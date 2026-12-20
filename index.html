@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudelya</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: sans-serif;
+      font-size: 48px;
+      font-weight: bold;
+      background-color: #ffffff;
+      color: #111111;
+    }
+  </style>
+</head>
+<body>
+  <div id="isim">Aleyna</div>
+
+  <script>
+    const isimler = ["Aleyna", "Dilşah", "Sude"];
+    let sira = 0;
+    const kutu = document.getElementById("isim");
+
+    setInterval(() => {
+      sira = (sira + 1) % isimler.length;
+      kutu.textContent = isimler[sira];
+    }, 1500); // 1500 = 1.5 saniyede bir değişir
+  </script>
+</body>
+</html>
