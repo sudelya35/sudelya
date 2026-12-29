@@ -1,0 +1,111 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050608;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.screen {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 35px 7%;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.9), rgba(0,0,0,.2)),
+    url("acilis.png") center/cover no-repeat;
+}
+
+.shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg, rgba(0,0,0,.8),
+    transparent 65%
+  );
+  pointer-events: none;
+}
+
+header, .content, footer {
+  position: relative;
+  z-index: 1;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 5px;
+}
+
+.subtitle, footer {
+  display: block;
+  color: #aaa;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-top: 12px;
+}
+
+.content {
+  max-width: 650px;
+}
+
+.warning {
+  color: #c52b35;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+h1 {
+  font-size: clamp(65px, 12vw, 125px);
+  font-weight: 900;
+  letter-spacing: 8px;
+  margin: 15px 0;
+  text-shadow: 0 5px 30px #000;
+}
+
+.description {
+  color: #ddd;
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+button {
+  padding: 16px 35px;
+  background: #8e101b;
+  border: 1px solid #d43c47;
+  color: white;
+  font-weight: bold;
+  letter-spacing: 3px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #bd1b29;
+}
+
+.coming {
+  color: #aaa;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-top: 18px;
+}
+
+@media (max-width: 600px) {
+  .screen {
+    min-height: 100svh;
+    padding: 25px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+}
